@@ -12,13 +12,13 @@
 
 3. Edit `RNA_Seq.config` file:
 * `params.infile`: full path to the tsv file
-* `params.output_dir`: full path to working directory created in step 1.
+* `params.output_dir`: full path to working directory created in step 1
 * `params.prefix`: prefix use to label output files
-* `params.genome`: set genomic parameters which include species, ucsc, assembly, set and ensemble.
+* `params.genome`: set genomic parameters which include species, ucsc, assembly, set and ensemble
 * `params.read_length`: read length used
-* `params.paired_end`: true for paired end; false for unpaired end.
-* `params.stranded`: true for stranded while false for not stranded.
-* `params.modules`: change the module versions used if it is necessary.
+* `params.paired_end`: true for paired end; false for unpaired end
+* `params.stranded`: true for stranded while false for not stranded
+* `params.modules`: change the module versions used if it is necessary
 
 
 4. Start the pipelines using `submit_RNA_Seq.qsub`.
